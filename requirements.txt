@@ -1,0 +1,4 @@
+ccxt>=4.4.0
+pandas
+requests
+python-dotenv
